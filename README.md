@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=Unity+%26+C%23+Game+Developer+%F0%9F%8E%AE;3D+Modeling+with+Blender+%F0%9F%9B%A1%EF%B8%8F;Building+fun+gameplay+systems+%E2%9A%99%EF%B8%8F;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=Unity+%26+C%23+Game+Developer+%F0%9F%8E%AE;Building+fun+gameplay+systems+%E2%9A%99%EF%B8%8F;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,35 +12,15 @@
   <img src="https://komarev.com/ghpvc/?username=sitravx&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
 </p>
 
----
-
-### 🎮 About Me
-
-```csharp
-public class Sitravx : GameDeveloper
-{
-    public string[] Engine   = { "Unity" };
-    public string[] Code     = { "C#", "C", "Python" };
-    public string[] Modeling = { "Blender" };
-    public string   Focus    = "Gameplay mechanics & game feel";
-    public string   Status   = "Learning by building 🚀";
-}
-```
+<p align="center">
+  <img src="./about.svg" width="100%" alt="About Sitravx"/>
+</p>
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,c,py,blender,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,c,py,git,github,vscode&theme=dark" />
 </p>
-
-### 🕹️ Projects
-
-| Project | Description |
-|---|---|
-| 🚀 [**Rocket Boost**](https://github.com/sitravx/Rocket-Boost) | Physics-based rocket game built while learning Unity |
-| 🧱 [**Obstacle Dodge**](https://github.com/sitravx/Obstacle-Dodge) | Dodge the obstacles and reach the finish |
-| 🛡️ [**War Helmet Model**](https://github.com/sitravx/War-Helmet-Model2) | 3D war helmet modeled in Blender |
-| 📚 [**Udemy C# Lessons**](https://github.com/sitravx/Udemy-CS-Lessons) | My C# practice and course notes |
 
 ### 📊 GitHub Stats
 
@@ -52,7 +32,7 @@ public class Sitravx : GameDeveloper
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sitravx/sitravx/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sitravx/sitravx/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/sitravx/sitravx/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/sitravx/sitravx/output/github-snake-dark.svg" />
   </picture>
 </p>
 
