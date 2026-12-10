@@ -28,14 +28,6 @@
   <img src="https://streak-stats.demolab.com?user=sitravx&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sitravx/sitravx/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sitravx/sitravx/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/sitravx/sitravx/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
 <!-- FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
