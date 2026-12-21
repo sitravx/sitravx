@@ -1,10 +1,10 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=200&section=header&text=Sitravx&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Games%20%26%20Electronics&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=200&section=header&text=Sitravx&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Games%20and%20Electronics&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&lines=Game+Developer+%26+Level+Designer+%F0%9F%8E%AE;Godot+%7C+Unity+%7C+C+Family+%E2%9A%99%EF%B8%8F;Electronics+%26+Robotics+Enthusiast+%F0%9F%A4%96;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Game+Developer+%26+Level+Designer+%F0%9F%8E%AE;Godot+%7C+Unity+%7C+C+Family+%E2%9A%99%EF%B8%8F;Electronics+%26+Robotics+Enthusiast+%F0%9F%A4%96;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,11 +14,12 @@
 
 ### 👾 About Me
 
-- 🎮 I develop games with **Godot** (and also **Unity**), focusing on fun gameplay mechanics.
-- 🗺️ I love **game design & level design**: pacing, player experience and making levels feel good to play.
-- 🤖 I'm into **electronics & robotics**, designing circuits and PCBs with **Altium** and **KiCad**.
-- 💻 Comfortable in the **C family**: C, C++ and C#.
-- 🚀 Always learning something new.
+- 🎮 Developing games with **Godot** & **Unity**
+- 🗺️ Game design & level design
+- 🤖 Electronics & robotics
+- 🔌 Circuit & PCB design with **Altium** & **KiCad**
+- 💻 C family: **C**, **C++**, **C#**
+- 🚀 Always learning
 
 ### 🛠️ Tech Stack
 
