@@ -11,18 +11,9 @@
   <img src="https://komarev.com/ghpvc/?username=sitravx&label=Profile%20Views&color=ffb000&style=for-the-badge" />
 </p>
 
-```bash
-$ whoami
-sitravx
-
-$ cat about.txt
-> Developing games      [Godot, Unity]
-> Game & level design
-> Electronics & robotics
-> Circuit & PCB design  [Altium, KiCad]
-> C family              [C, C++, C#]
-> Always learning
-```
+<p align="center">
+  <img src="./about.svg" width="100%" alt="About Sitravx"/>
+</p>
 
 ### ⚙️ Tech Stack
 
