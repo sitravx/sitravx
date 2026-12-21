@@ -63,12 +63,12 @@
   </g>
 
   <!-- lines -->
-  <text x="28" y="76" class="ln l1"><tspan class="p">sitravx@unity</tspan><tspan class="dim">:</tspan><tspan class="acc">~</tspan><tspan class="c">$ ./boot --mode=gameplay</tspan></text>
+  <text x="28" y="76" class="ln l1"><tspan class="p">sitravx@unity/godot</tspan><tspan class="dim">:</tspan><tspan class="acc">~</tspan><tspan class="c">$ ./boot --mode=gameplay</tspan></text>
 
-  <text x="28" y="112" class="ln l2"><tspan class="ok">[ OK ]</tspan><tspan class="key"> ROLE      </tspan><tspan class="dim">»</tspan><tspan class="val"> Game Developer</tspan></text>
-  <text x="28" y="140" class="ln l3"><tspan class="ok">[ OK ]</tspan><tspan class="key"> ENGINE    </tspan><tspan class="dim">»</tspan><tspan class="val"> Unity</tspan></text>
-  <text x="28" y="168" class="ln l4"><tspan class="ok">[ OK ]</tspan><tspan class="key"> LANGUAGES </tspan><tspan class="dim">»</tspan><tspan class="val"> C#  </tspan><tspan class="dim">//</tspan><tspan class="val">  C  </tspan><tspan class="dim">//</tspan><tspan class="val">  Python</tspan></text>
-  <text x="28" y="196" class="ln l5"><tspan class="ok">[ OK ]</tspan><tspan class="key"> FOCUS     </tspan><tspan class="dim">»</tspan><tspan class="val"> Gameplay mechanics &amp; game feel</tspan></text>
+  <text x="28" y="112" class="ln l2"><tspan class="ok">[ OK ]</tspan><tspan class="key"> ROLE      </tspan><tspan class="dim">»</tspan><tspan class="val"> Game Developer/Mechatronics Engineering</tspan></text>
+  <text x="28" y="140" class="ln l3"><tspan class="ok">[ OK ]</tspan><tspan class="key"> ENGINE    </tspan><tspan class="dim">»</tspan><tspan class="val"> Unity/Godot</tspan></text>
+  <text x="28" y="168" class="ln l4"><tspan class="ok">[ OK ]</tspan><tspan class="key"> LANGUAGES </tspan><tspan class="dim">»</tspan><tspan class="val"> C#/GDScript/Python  </tspan><tspan class="dim">//</tspan><tspan class="val">  C  </tspan><tspan class="dim">//</tspan><tspan class="val">  Python</tspan></text>
+  <text x="28" y="196" class="ln l5"><tspan class="ok">[ OK ]</tspan><tspan class="key"> FOCUS     </tspan><tspan class="dim">»</tspan><tspan class="val"> Gameplay mechanics &amp; game feel &amp; Electronics</tspan></text>
   <text x="28" y="224" class="ln l6"><tspan class="ok">[ OK ]</tspan><tspan class="key"> MISSION   </tspan><tspan class="dim">»</tspan><tspan class="val"> Build games that feel good to play</tspan></text>
 
   <g class="ln l7">
