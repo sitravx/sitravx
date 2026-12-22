@@ -34,10 +34,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sitravx&bg_color=0F2227&color=7FE0C0&line=7FE0C0&point=E8F8FF&area=true&area_color=7FE0C0&hide_border=true" width="100%" />
-</p>
-
 ### Stack
 
 <p align="center">
